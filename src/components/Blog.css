@@ -1,0 +1,66 @@
+/* Blog section styles */
+.blog-section {
+  margin: 3rem 0;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+.blog-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.blog-article {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+.blog-article:last-child {
+  border-bottom: none;
+}
+.blog-article h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.blog-article p {
+  color: #444;
+  margin-bottom: 0.25rem;
+}
+.blog-meta {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #666;
+}
+.blog-author {
+  font-weight: 500;
+}
+.blog-date {
+  margin-left: 0.5rem;
+}
+.blog-tags {
+  margin-left: 0.5rem;
+}
+.blog-tag {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #3730a3;
+  border-radius: 0.25rem;
+  padding: 0.1rem 0.5rem;
+  margin-right: 0.25rem;
+  font-size: 0.85rem;
+}
+.blog-actions {
+  margin-top: 0.5rem;
+}
+.blog-link {
+  display: inline-block;
+  margin-right: 0.75rem;
+  color: #6366f1;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.blog-link:hover {
+  color: #3730a3;
+}

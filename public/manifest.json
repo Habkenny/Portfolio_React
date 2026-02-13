@@ -1,0 +1,40 @@
+{
+  "name": "Habeeb Kehinde Portfolio",
+  "short_name": "HK Portfolio",
+  "description": "Frontend Developer portfolio showcasing responsive, accessible, and modern web projects",
+  "start_url": "/ReactPortfolioJAN/",
+  "scope": "/ReactPortfolioJAN/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/ReactPortfolioJAN/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/ReactPortfolioJAN/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "developer", "technology"],
+  "screenshots": [
+    {
+      "src": "/ReactPortfolioJAN/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/ReactPortfolioJAN/screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
