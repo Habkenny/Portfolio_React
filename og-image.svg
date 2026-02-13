@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="url(#g)" opacity="0.18"/>
+  <text x="60" y="190" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#ffffff">Habeeb Kehinde</text>
+  <text x="60" y="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#d0d0ff">Frontend Developer • React • UI/UX</text>
+  <text x="60" y="340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="32" fill="#e5e7eb">Responsive • Accessible • Modern Web</text>
+  <text x="60" y="410" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="28" fill="#9aa0ff">habkenny.github.io/ReactPortfolioJAN</text>
+</svg>
