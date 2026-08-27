@@ -115,8 +115,10 @@ const Hero = () => {
           <span className="visually-hidden">
             Habeeb Kehinde - Professional Portfolio
           </span>
-          <span>I am a </span>
-          <span ref={typedRef} aria-live="polite" aria-atomic="true"></span>
+          <span>I'm a </span>
+          <span ref={typedRef} aria-live="polite" aria-atomic="true">
+            digital experiences
+          </span>
         </motion.h1>
         <motion.p
           className="hero-subtitle"
@@ -132,10 +134,10 @@ const Hero = () => {
             lineHeight: 1.7,
           }}
         >
-          Specializing in modern web development with <strong>React</strong>,{" "}
-          <strong>TypeScript</strong>, and <strong>Tailwind CSS</strong>. I
-          create responsive, accessible, and performant web applications with a
-          focus on exceptional user experiences.
+          I turn complex ideas into clear, responsive interfaces with{" "}
+          <strong>React</strong>, <strong>TypeScript</strong>, and modern CSS.
+          From first interaction to final detail, I build products that feel
+          thoughtful, accessible, and easy to use.
         </motion.p>
 
         {/* Stats Section */}
@@ -348,4 +350,3 @@ const Hero = () => {
 };
 
 export default Hero;
-

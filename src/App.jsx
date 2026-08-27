@@ -10,9 +10,7 @@ import {
   Contact,
   Footer,
   ScrollToTop,
-  Blog,
 } from "./components";
-import TechStackCarousel from "./components/TechStackCarousel.jsx";
 
 /**
  * Main App Component
@@ -40,10 +38,6 @@ function App() {
           </div>
           <hr className="section-divider" />
           <div className="section-fade">
-            <TechStackCarousel />
-          </div>
-          <hr className="section-divider" />
-          <div className="section-fade">
             <Skills />
           </div>
           <hr className="section-divider" />
@@ -51,9 +45,7 @@ function App() {
             <Education />
           </div>
           <hr className="section-divider" />
-          <div className="section-fade">
-            <Blog />
-          </div>
+          <div className="section-fade">{/* Blog removed */}</div>
           <hr className="section-divider" />
           <div className="section-fade">
             <Contact />

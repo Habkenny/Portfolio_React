@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import profileImg from "../Snapshots/HABEEB.JPG";
 
 const About = () => (
   <section
@@ -145,7 +146,7 @@ const About = () => (
           }}
         />
         <img
-          src="https://avatars.githubusercontent.com/u/10505536?v=4"
+          src={profileImg}
           alt="Habeeb Kehinde Avatar"
           style={{
             width: 96,
@@ -249,4 +250,3 @@ const About = () => (
 );
 
 export default React.memo(About);
-

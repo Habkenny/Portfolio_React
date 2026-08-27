@@ -160,4 +160,3 @@ Navbar.propTypes = {
 };
 
 export default React.memo(Navbar);
-

@@ -13,6 +13,7 @@ const Contact = () => {
   });
   const [errors, setErrors] = useState({});
   const [showSuccess, setShowSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [isLoading, setIsLoading] = useState(false);
 
   const handleChange = useCallback((e) => {
@@ -48,7 +49,7 @@ const Contact = () => {
   );
 
   const handleSubmit = useCallback(
-    (e) => {
+    async (e) => {
       e.preventDefault();
       const newErrors = validate(formData);
       setErrors(newErrors);
@@ -61,14 +62,30 @@ const Contact = () => {
         if (firstErrorField) firstErrorField.focus();
         return;
       }
-      // Simulate form submission with loading state
       setIsLoading(true);
-      setTimeout(() => {
+      setSubmitError("");
+      try {
+        const response = await fetch("/", {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({
+            "form-name": "contact",
+            "bot-field": "",
+            ...formData,
+          }).toString(),
+        });
+
+        if (!response.ok) throw new Error("Form submission failed");
         setIsLoading(false);
         setShowSuccess(true);
         setFormData({ name: "", email: "", message: "" });
         setTimeout(() => setShowSuccess(false), 5000);
-      }, 1200);
+      } catch {
+        setIsLoading(false);
+        setSubmitError(
+          "Your message could not be sent. Please try again or contact me directly.",
+        );
+      }
     },
     [formData, validate],
   );
@@ -194,6 +211,11 @@ const Contact = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
         >
           <input type="hidden" name="form-name" value="contact" />
+          <p hidden>
+            <label>
+              Do not fill this out: <input name="bot-field" />
+            </label>
+          </p>
 
           <motion.div
             className="form-group"
@@ -351,6 +373,17 @@ const Contact = () => {
           </motion.button>
 
           <AnimatePresence>
+            {submitError && (
+              <motion.div
+                className="form-response error"
+                role="alert"
+                initial={{ opacity: 0, y: -10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+              >
+                {submitError}
+              </motion.div>
+            )}
             {showSuccess && (
               <motion.div
                 className="form-success"
@@ -380,4 +413,3 @@ Contact.propTypes = {
 };
 
 export default React.memo(Contact);
-
